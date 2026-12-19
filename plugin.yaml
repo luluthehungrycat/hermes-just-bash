@@ -1,0 +1,4 @@
+name: hermes-just-bash
+version: 0.1.0
+description: Experimental capability-restricted virtual terminal for Hermes Agent
+kind: backend
